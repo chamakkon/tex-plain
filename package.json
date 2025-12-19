@@ -1,0 +1,33 @@
+{
+  "name": "latex-paper-template",
+  "version": "1.0.0",
+  "description": "LaTeX論文執筆用ベーステンプレート - textlintはグローバルインストールを推奨",
+  "private": true,
+  "scripts": {
+    "textlint": "textlint 'src/**/*.tex'",
+    "textlint:ja": "textlint -c .textlintrc.ja 'src/**/*.tex'",
+    "textlint:en": "textlint -c .textlintrc.en 'src/**/*.tex'",
+    "textlint:fix": "textlint --fix 'src/**/*.tex'"
+  },
+  "keywords": [
+    "latex",
+    "paper",
+    "template",
+    "academic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "textlint": "^13.3.3",
+    "textlint-filter-rule-comments": "^1.2.2",
+    "textlint-rule-preset-ja-technical-writing": "^10.0.1",
+    "textlint-rule-preset-ja-spacing": "^2.3.0",
+    "textlint-rule-prh": "^6.0.0",
+    "textlint-rule-write-good": "^2.0.0",
+    "textlint-rule-alex": "^5.0.0",
+    "textlint-rule-rousseau": "^1.4.6",
+    "textlint-rule-no-dead-link": "^5.2.0",
+    "textlint-rule-terminology": "^5.0.0"
+  }
+}
+

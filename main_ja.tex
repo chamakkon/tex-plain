@@ -1,0 +1,44 @@
+
+\documentclass[
+  lualatex, dvipdfmx,  % ワークフローは必ず明示的に指定する
+]{nlp2026}
+
+\usepackage{graphicx,xcolor}  % グラフィックス関連
+\usepackage{pxrubrica}        % ルビ
+\usepackage{url}
+
+
+\usepackage[T1]{fontenc}      % モダンなフォントエンコーディング
+\usepackage{jlreq-deluxe}     % 多書体化（otf パッケージは使用しない）
+\usepackage{pxrubrica}        % ルビ
+
+\usepackage{bxjalipsum}       % ダミーテキスト
+\usepackage{hyperref}
+\hypersetup{
+	colorlinks=true, 
+    citecolor=blue, 
+    linkcolor=blue,
+    urlcolor=blue,
+	pdfborder={0 0 0},
+}
+\usepackage[verb]{bxghost}    
+\DeclareEmphSequence{\gtfamily\sffamily\bfseries}
+
+\newcommand{\pkg}[1]{\textsf{#1}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\comment}[1]{\textcolor{red}{#1}}
+
+
+
+\input{src_ja/00_metadata}
+
+\begin{document}
+
+\maketitle
+\input{src_ja/00_abstract}
+
+\input{src_ja/01_introduction}
+\bibliography{bib/references}
+
+
+\end{document}

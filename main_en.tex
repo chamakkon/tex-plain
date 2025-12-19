@@ -1,0 +1,77 @@
+
+% This is a base template for English academic papers
+
+%% ========================================
+%% Document Class
+%% ========================================
+% Standard article class
+% Replace with conference format class as needed
+% Examples:
+%   \documentclass[conference]{IEEEtran}
+%   \documentclass[sigconf]{acmart}
+
+\documentclass[12pt,a4paper]{article}
+
+%% ========================================
+%% Package Imports
+%% ========================================
+
+% Basic packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}       % Graphics
+\usepackage{amsmath}        % Mathematics
+\usepackage{amssymb}        % Math symbols
+\usepackage{cite}           % Citations
+\usepackage{url}            % URLs
+\usepackage{hyperref}       % Hyperlinks
+
+% Page layout
+\usepackage[margin=25mm]{geometry}
+
+% Useful packages
+\usepackage{booktabs}       % Professional tables
+\usepackage{listings}       % Source code
+\usepackage{color}          % Colors
+
+%% ========================================
+%% Document Information
+%% ========================================
+% Title, author, date and other settings
+% Edit in src_en/00_metadata.tex
+\input{src_en/00_metadata}
+
+%% ========================================
+%% Document Body
+%% ========================================
+\begin{document}
+
+\maketitle
+
+% Abstract
+% Edit in src_en/00_abstract.tex
+\input{src_en/00_abstract}
+
+% Include chapter files
+% Add or remove chapters as needed
+\input{src_en/01_introduction}
+% \input{src_en/02_related_work}
+% \input{src_en/03_method}
+% \input{src_en/04_experiment}
+% \input{src_en/05_conclusion}
+
+%% ========================================
+%% References
+%% ========================================
+% Using BibTeX
+\bibliographystyle{plain}
+\bibliography{bib/references}
+
+% Manual bibliography (alternative)
+% \begin{thebibliography}{99}
+% \bibitem{example}
+% Author Name, ``Paper Title,'' Journal Name, vol.~XX, no.~Y, pp.~ZZ--ZZ, Year.
+% \end{thebibliography}
+
+\end{document}
+

@@ -1,0 +1,38 @@
+# LaTeX一時ファイル
+*.aux
+*.log
+*.bbl
+*.blg
+*.toc
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+*.xdv
+
+# PDF出力ディレクトリ
+/out/*
+!/out/.gitkeep
+
+# 一時ディレクトリ
+/tmp/*
+!/tmp/.gitkeep
+
+# エディタ関連
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# textlint関連
+node_modules/
+npm-debug.log
+yarn-error.log
+

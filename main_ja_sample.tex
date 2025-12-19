@@ -1,0 +1,82 @@
+% LaTeX論文テンプレート（日本語）
+% 日本語論文執筆用のベーステンプレートです
+
+%% ========================================
+%% ドキュメントクラスの選択
+%% ========================================
+% 標準的なarticleクラスを使用
+% 各プロジェクトで必要に応じて会議フォーマットのクラスに変更してください
+% 例: \documentclass{jarticle}
+%     \documentclass[conference]{IEEEtran}
+%     \documentclass[sigconf]{acmart}
+%     \documentclass[platex,dvipdfmx]{nlp2026}  % 注意: pLaTeX/upLaTeX専用
+
+\documentclass[12pt,a4paper]{nlp2026}
+
+%% ========================================
+%% パッケージの読み込み
+%% ========================================
+
+% 日本語対応（LuaLaTeX使用時）
+% 注意: NLP2026クラスは既にluatexjaを読み込んでいます
+% \usepackage{luatexja}
+% \usepackage[ipaex]{luatexja-preset}
+
+% 基本パッケージ
+% 注意: NLP2026クラスは既にamsmath, amssymb, graphicx, xcolorなどを読み込んでいます
+% \usepackage{graphicx}       % NLP2026が読み込み済み
+% \usepackage{amsmath}        % NLP2026が読み込み済み
+% \usepackage{amssymb}        % NLP2026が読み込み済み（競合エラーを避けるためコメントアウト）
+\usepackage{cite}           % 引用
+\usepackage{url}            % URL
+\usepackage{hyperref}       % ハイパーリンク
+
+% ページレイアウト
+\usepackage[margin=25mm]{geometry}
+
+% その他便利なパッケージ
+\usepackage{booktabs}       % 表の罫線
+\usepackage{listings}       % ソースコード
+% \usepackage{color}          % NLP2026(xcolor)が読み込み済み
+
+%% ========================================
+%% ドキュメント情報
+%% ========================================
+% タイトル、著者、日付などの設定
+% src_ja/00_metadata.tex で編集してください
+\input{src_ja/00_metadata}
+
+%% ========================================
+%% 本文
+%% ========================================
+\begin{document}
+
+\maketitle
+
+% 概要
+% src_ja/00_abstract.tex で編集してください
+\input{src_ja/00_abstract}
+
+% 章ファイルの読み込み
+% 必要に応じて章を追加・削除してください
+\input{src_ja/01_introduction}
+% \input{src_ja/02_related_work}
+% \input{src_ja/03_method}
+% \input{src_ja/04_experiment}
+% \input{src_ja/05_conclusion}
+
+%% ========================================
+%% 参考文献
+%% ========================================
+% BibTeXを使用する場合
+% 日本語の場合は jplain または junsrt を使用
+\bibliographystyle{jplain}
+\bibliography{bib/references}
+
+% 手動で参考文献を記述する場合は以下を使用
+% \begin{thebibliography}{99}
+% \bibitem{example}
+% 著者名, ``論文タイトル,'' 学会誌名, vol.~XX, no.~Y, pp.~ZZ--ZZ, 年.
+% \end{thebibliography}
+
+\end{document}
